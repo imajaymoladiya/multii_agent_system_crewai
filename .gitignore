@@ -1,0 +1,14 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+
+# Virtual environment
+myenv/
+
+# Logs
+logs/
+
+# CrewAI / LLM cache
+.cache/
