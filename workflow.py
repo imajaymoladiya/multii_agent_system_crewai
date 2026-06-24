@@ -41,9 +41,9 @@ litellm.completion = _patched_completion
 
 def _build_llm() -> LLM:
     api_key = os.getenv("GROQ_API_KEY")
-    model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    model = os.getenv("GROQ_MODEL")
 
-    if not api_key or api_key == "your_groq_api_key_here":
+    if not api_key:
         raise EnvironmentError("GROQ_API_KEY is missing. Set it in your .env file.")
 
     logger.info(f"[LLM] Using groq/{model}")
